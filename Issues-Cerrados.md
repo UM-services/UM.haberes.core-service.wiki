@@ -1,5 +1,62 @@
 # Issues Cerrados - Servicio de Haberes
 
+## #45: fix(docs): corregir URLs del repositorio en README (#44)
+**Creado:** 2025-02-16T09:49:38+00:00
+**Cerrado:** 2025-02-16T09:50:12+00:00
+
+**Milestone:** Documentación
+
+**Labels:** bug, documentation
+
+* actualizar URL de documentación de API
+* actualizar URL de wiki del proyecto
+* actualizar URL de documentación técnica
+* corregir comandos de instalación git
+
+Closes #44
+
+---
+
+## #44: `fix(docs): corregir URLs en documentación del README`
+**Creado:** 2025-02-16T09:48:27+00:00
+**Cerrado:** 2025-02-16T09:50:14+00:00
+
+**Milestone:** Documentación
+
+**Labels:** bug, documentation
+
+## Problema
+Las URLs en el README apuntan a un repositorio incorrecto (`um.tesoreria.haberes.service` en lugar de `UM.haberes.core-service`).
+
+## Cambios necesarios
+Actualizar las siguientes URLs en el README:
+
+### Documentación
+- [x] Documentación de la API:
+  - De: https://um-services.github.io/um.tesoreria.haberes.service
+  - A: https://um-services.github.io/UM.haberes.core-service
+
+- [x] Wiki del Proyecto:
+  - De: https://github.com/UM-services/um.tesoreria.haberes.service/wiki
+  - A: https://github.com/UM-services/UM.haberes.core-service/wiki
+
+- [x] Documentación Técnica:
+  - De: https://um-services.github.io/um.tesoreria.haberes.service/project-documentation
+  - A: https://um-services.github.io/UM.haberes.core-service/project-documentation
+
+
+## Tipo de cambio
+- [ ] Breaking change
+- [ ] Nueva funcionalidad
+- [x] Bug fix
+
+## Impacto
+- Mejora la accesibilidad a la documentación
+- Corrige enlaces rotos
+- Mantiene consistencia en las referencias al repositorio
+
+---
+
 ## #43: feat(docs): implementar GitHub Pages y documentación automática (#42)
 **Creado:** 2025-02-16T09:40:42+00:00
 **Cerrado:** 2025-02-16T09:41:45+00:00
