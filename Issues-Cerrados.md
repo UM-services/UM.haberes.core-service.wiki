@@ -1,5 +1,63 @@
 # Issues Cerrados - Servicio de Haberes
 
+## #47: chore(deps): actualizar Spring Boot 3.4.3 y SpringDoc 2.8.5 (#46)
+**Creado:** 2025-02-28T12:15:06+00:00
+**Cerrado:** 2025-02-28T12:16:32+00:00
+
+**Labels:** enhancement
+
+* spring-boot-starter-parent: 3.4.2 -> 3.4.3
+* springdoc-openapi-starter-webmvc-ui: 2.8.4 -> 2.8.5
+
+Closes #46
+
+---
+
+## #46: chore(deps): actualizar Spring Boot y SpringDoc OpenAPI
+**Creado:** 2025-02-28T12:13:03+00:00
+**Cerrado:** 2025-02-28T12:16:34+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** enhancement
+
+## Cambios propuestos
+Actualización de dependencias críticas del framework:
+
+### Spring Framework
+- Spring Boot Parent:
+  - De: 3.4.2
+  - A: 3.4.3
+
+### Documentación
+- SpringDoc OpenAPI UI:
+  - De: 2.8.4
+  - A: 2.8.5
+
+## Tipo de cambio
+- [ ] Breaking change
+- [ ] Nueva funcionalidad
+- [x] Mantenimiento
+
+## Motivación
+Mantener el proyecto actualizado con las últimas versiones estables que incluyen:
+- Correcciones de bugs
+- Mejoras de seguridad
+- Optimizaciones de rendimiento
+
+## Checklist
+- [ ] Verificar compatibilidad entre versiones
+- [ ] Ejecutar suite de pruebas
+- [ ] Validar generación de documentación OpenAPI
+- [ ] Actualizar documentación si es necesario
+
+## Notas adicionales
+Se recomienda revisar los changelogs de:
+- [Spring Boot 3.4.3](https://github.com/spring-projects/spring-boot/releases)
+- [SpringDoc OpenAPI 2.8.5](https://github.com/springdoc/springdoc-openapi/releases)
+
+---
+
 ## #45: fix(docs): corregir URLs del repositorio en README (#44)
 **Creado:** 2025-02-16T09:49:38+00:00
 **Cerrado:** 2025-02-16T09:50:12+00:00
