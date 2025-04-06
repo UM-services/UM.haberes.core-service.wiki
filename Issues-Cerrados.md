@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio de Haberes
 
+## #50: add DocenteDesignacion
+**Creado:** 2025-04-06T11:04:34+00:00
+**Cerrado:** 2025-04-06T11:05:31+00:00
+
+**Milestone:** Migración de reportes a report-service
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #49: fix: mejora en el manejo y documentación de excepciones (#48) - Agreg…
 **Creado:** 2025-03-29T14:36:15+00:00
 **Cerrado:** 2025-03-29T14:36:53+00:00
