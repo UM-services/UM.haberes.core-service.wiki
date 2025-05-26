@@ -3,6 +3,10 @@
 ## #51: Issue: Mejora en el manejo de estados docentes y optimización de código
 **Creado:** 2025-05-26T00:04:05+00:00
 
+**Milestone:** Documentación
+
+**Labels:** documentation, enhancement
+
 # Issue: Mejora en el manejo de estados docentes y optimización de código
 
 ## Descripción
